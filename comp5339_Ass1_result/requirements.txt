@@ -1,0 +1,31 @@
+# Python packages required for COMP5339 Assignment 1 Data Processing
+
+# Core data processing libraries
+pandas>=1.5.0
+numpy>=1.20.0
+
+# Data visualization
+matplotlib>=3.5.0
+
+# Geospatial data processing 
+geopandas>=0.12.0
+shapely>=1.8.0
+folium>=0.14.0
+
+# Database connectivity
+duckdb>=0.9.0
+
+# HTTP requests and web scraping
+requests>=2.28.0
+
+# Built-in Python modules (no installation required):
+os>=3.7.0
+time>=3.7.0
+re>=3.7.0
+warnings>=3.7.0
+pathlib>=3.7.0
+urllib.parse>=3.7.0
+
+# Jupyter notebook support (if running in Jupyter)
+jupyter>=1.0.0
+ipykernel>=6.0.0
